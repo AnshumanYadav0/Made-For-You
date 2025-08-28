@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Nikhilam",
+    "name": "निखिलं नवतश्चरमं दशतः (Nikhilam Navatashcaramam Dashatah)",
+    "translation": "All from 9 and the last from 10",
+    "description": "A powerful sutra for multiplying numbers that are close to a base like 100, 1000, etc. The method uses the differences of the numbers from their base to simplify the multiplication.",
+    "type": "Multiplication",
+    "tags": ["multiplication", "base-method"],
+    "applicability": "is_near_base_multiplication",
+    "example_problem": "98 * 97"
+  },
+  {
+    "id": "Ekadhikena",
+    "name": "एकाधिकेन पूर्वेण (Ekadhikena Purvena)",
+    "translation": "By one more than the previous one",
+    "description": "A simple sutra for squaring numbers that end in 5. It can also be used for multiplications where the last digits of the two numbers sum to 10 and the preceding digits are identical.",
+    "type": "Squaring / Multiplication",
+    "tags": ["squaring", "multiplication", "ends-in-5"],
+    "applicability": "is_squaring_ending_in_5",
+    "example_problem": "75 * 75"
+  }
+]

@@ -1,0 +1,35 @@
+# Core AI/ML
+torch
+tensorflow
+transformers
+scikit-learn
+pandas
+
+# NLP
+spacy
+nltk
+
+# Math and Computation
+numpy
+sympy
+
+# Database Connectors
+psycopg2-binary # For PostgreSQL
+pymongo # For MongoDB
+neo4j # For Neo4j Knowledge Graph
+elasticsearch # For ElasticSearch
+
+# Web & API Framework (for potential future REST API)
+fastapi
+uvicorn
+
+# Cloud Storage
+boto3 # For AWS S3
+google-cloud-storage # For Google Cloud Storage
+
+# Audio Processing
+pydub
+librosa
+
+# Note: Some components like Unity/Unreal Engine for the holographic display
+# are external and not managed via pip. This list is for the Python backend.
